@@ -8,7 +8,7 @@
 			delta += 4; \
 			break; \
 		case '\'': \
-			delta += 5; \
+			delta += 4; \
 			break; \
 		case '<': \
 		case '>': \
@@ -35,10 +35,9 @@
 				memcpy(outp, inp-ncopy, sizeof(*outp)*ncopy); \
 				outp += ncopy; ncopy = 0; \
 				*outp++ = '&'; \
-				*outp++ = 'a'; \
-				*outp++ = 'p'; \
-				*outp++ = 'o'; \
-				*outp++ = 's'; \
+				*outp++ = '#'; \
+				*outp++ = '3'; \
+				*outp++ = '9'; \
 				*outp++ = ';'; \
 				break; \
 			case '&': \

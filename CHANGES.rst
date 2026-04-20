@@ -5,6 +5,8 @@ Unreleased
 
 -   Drop support for Python 3.9.
 -   Remove previously deprecated code.
+-   Fix the C escape implementation to continue escaping single quotes as
+    ``&#39;`` for consistency with the Python fallback and previous releases.
 
 
 Version 3.0.3
